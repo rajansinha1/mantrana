@@ -1,0 +1,12 @@
+flowchart TD
+    A[Step 1: What is being asked?] -->|Better decisions, alignment, steadiness| B[Level 3]
+    A -->|'Something is missing', no interest in tools| C[Step 2: Relationship to insight]
+    C -->|Insight feels exciting or empowering| B
+    C -->|Insight feels familiar or irrelevant| D[Step 3: Effect of silence]
+    D -->|Silence creates anxiety or fixing| B
+    D -->|Silence settles attention| E[Step 4: Identity signals]
+    E -->|'This fits who I am'| F[Retreat immediately]
+    E -->|No identity narration| G[continue]
+    style B fill:#90EE90
+    style F fill:#FFB6C1
+    style G fill:#D3D3D3
